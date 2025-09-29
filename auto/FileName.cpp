@@ -8,7 +8,7 @@ struct Auto
 	int displacement;// об'єм двигуна
 	int power;
 	int diameter_wheel;// діаметр коліс
-	char color[30];
+	char color[50];
 	char transmission[30];// тип коробки передач
 };
 void fill_auto(Auto& car, int index) {
